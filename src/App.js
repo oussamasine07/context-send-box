@@ -1,13 +1,13 @@
 
+import { RouterProvider as Router } from "react-router-dom"
+
 import './App.css';
-import Home from './components/pages/Home';
-import Navbar from './components/partials/Navbar';
+import { routes } from "./routes";
 
 function App() {
   return (
     <div className="App min-h-screen bg-gray-100 text-gray-800 font-sans">
-      <Navbar />
-      <Home />
+      <Router router={routes} />
     </div>
   );
 }
