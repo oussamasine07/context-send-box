@@ -1,10 +1,13 @@
 
 import './App.css';
+import Home from './components/pages/Home';
+import Navbar from './components/partials/Navbar';
 
 function App() {
   return (
-    <div className="App">
-      <h1 className="text-3xl font-bold underline">CONTEXT SEND BOX</h1>
+    <div className="App min-h-screen bg-gray-100 text-gray-800 font-sans">
+      <Navbar />
+      <Home />
     </div>
   );
 }
